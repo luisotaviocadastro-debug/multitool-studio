@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "YOUTUBE_DL_SKIP_DOWNLOAD=true npm install",
+  "installCommand": "YOUTUBE_DL_SKIP_DOWNLOAD=true npm install --legacy-peer-deps",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
