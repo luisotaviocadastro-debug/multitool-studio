@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "YOUTUBE_DL_SKIP_DOWNLOAD=true npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|ffmpeg/|sw\\.js|workbox-|manifest\\.webmanifest|icon\\.svg|apple-touch-icon\\.png|pwa-).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

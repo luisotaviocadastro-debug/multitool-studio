@@ -1,0 +1,17 @@
+MULTITOOL STUDIO — LICENÇAS DE COMPONENTES DE TERCEIROS
+
+1. PySide6 (Qt for Python)
+   Licença: LGPLv3 / GPLv3
+   Site oficial: https://www.qt.io/qt-for-python
+
+2. Pillow (PIL Fork)
+   Licença: Historical Permission Notice and Disclaimer (HPND)
+   Site oficial: https://python-pillow.org/
+
+3. FFmpeg e FFprobe
+   Licença: LGPL v2.1+ / GPL v2+ (conforme build incluído em engine/)
+   Site oficial: https://ffmpeg.org/
+
+4. yt-dlp
+   Licença: The Unlicense
+   Site oficial: https://github.com/yt-dlp/yt-dlp

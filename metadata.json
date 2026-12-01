@@ -1,0 +1,6 @@
+{
+  "name": "Multitool Studio",
+  "description": "Estúdio multimídia portátil e profissional com GIF Maker, Conversor FFmpeg/FFprobe, Downloader yt-dlp, Gerenciador de Tarefas e Histórico local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
